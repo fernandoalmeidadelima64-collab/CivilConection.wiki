@@ -8,7 +8,7 @@ Plataforma web projetada para conectar profissionais, obras e clientes no setor 
 
 * **Instituição:** Etec (Projeto Acadêmico)
 * **Objetivo:** Facilitar a ponte entre mão de obra qualificada e projetos de construção, centralizando informações de progresso, localização e contatos.
-* **Tecnologias:** HTML5, CSS3, JavaScript (Vanilla).
+* **Tecnologias:** Java, HTML, CSS, JavaScript.
 
 ---
 
